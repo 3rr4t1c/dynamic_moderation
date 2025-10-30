@@ -210,3 +210,6 @@ __marimo__/
 trash/
 data/
 experiments/
+
+# Mac files
+.DS_Store
